@@ -14,6 +14,7 @@ Nossa pesquisa parte da coleção de mamíferos do MZUSP. A partir de espécimes
 
 | Repositório | Descrição | Responsável |
 | --- | --- | --- |
+| [pubs-masto-mzusp](https://github.com/Masto-MZUSP/pubs-masto-mzusp) | Artigos publicados pelo laboratório | Curadoria |
 | [curad-masto-mzusp](https://github.com/Masto-MZUSP/curad-masto-mzusp) 🔒 | Normas, protocolos, modelos e scripts da curadoria da coleção | Curadoria |
 | [bioinfo-masto-mzusp](https://github.com/Masto-MZUSP/bioinfo-masto-mzusp) 🔒 | Tutoriais de bioinformática | Curadoria |
 | [frmt-masto-mzusp](https://github.com/Masto-MZUSP/frmt-masto-mzusp) 🔒 | Tutoriais de uso de equipamentos e softwares | Curadoria |
